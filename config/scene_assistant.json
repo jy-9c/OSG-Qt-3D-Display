@@ -1,0 +1,10 @@
+{
+  "_comment": "场景助手配置。界面「模型设置」按钮可即时修改 model 与 API Key 并写回本文件；手工修改本文件后需重启程序生效。api_key_file 为相对本文件所在目录的路径。",
+  "api_base_url": "https://cn-beijing.maas.qianwenaiapi.com/compatible-mode/v1",
+  "model": "qwen4-max",
+  "api_key_env": "DASHSCOPE_API_KEY",
+  "api_key_file": "scene_assistant_key.txt",
+  "max_tool_rounds": 5,
+  "request_timeout_ms": 60000,
+  "enable_thinking": false
+}
