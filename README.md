@@ -1,4 +1,4 @@
-# OSG + Qt 三维场景演示（OSG_Qt）
+# OSG + Qt 三维场景演示课设项目
 
 基于 **Qt 6 + Qt Advanced Docking System (ADS) + OpenSceneGraph (OSG)** 的 Windows 桌面三维场景演示程序：在 Qt 主窗口中嵌入 OSG 三维视图，展示日地月系统与多架各自独立航线的动态飞机，并通过停靠面板和自然语言「场景助手」控制场景。
 
