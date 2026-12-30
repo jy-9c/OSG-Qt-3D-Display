@@ -1,0 +1,21 @@
+# 构建产物
+build/
+*.o
+*.obj
+*.exp
+*.pdb
+*.pro.user
+Makefile*
+moc_*
+.qmake.stash
+.qtcreator/
+*.bak
+
+# 运行密钥（绝对不要提交）
+config/scene_assistant_key.txt
+run/config/scene_assistant_key.txt
+
+# 本地环境 / 临时文件
+.workbuddy/
+.DS_Store
+Thumbs.db
